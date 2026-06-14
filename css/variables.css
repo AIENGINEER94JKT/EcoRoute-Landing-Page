@@ -1,0 +1,8 @@
+:root {
+    --bg-main: #000000;
+    --accent: #00E676;
+    --text-main: #FFFFFF;
+    --text-sec: #A0A0A0;
+    --glass-bg: rgba(0, 230, 118, 0.05);
+    --glass-border: rgba(0, 230, 118, 0.22);
+}

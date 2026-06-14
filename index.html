@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoRoute Jakarta - AI Waste Fleet Command</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Modular CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <h1>EcoRoute Jakarta</h1>
+        <p>AI Open Innovation Challenge 2026</p>
+        <div class="pulse"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="glass">
+        <div class="nav-content">
+            <div class="logo">
+                <div class="logo-dot"></div>
+                EcoRoute
+            </div>
+            <div class="nav-links">
+                <a href="#problem">Challenges</a>
+                <a href="#about">Platform</a>
+                <a href="#features">Capabilities</a>
+                <a href="#compliance">Compliance</a>
+                <a href="#impact">Impact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <section id="hero">
+        <div id="canvas-container"></div>
+        <div class="container hero-content fade-in">
+            <div class="hero-label glass">AI Open Innovation Challenge 2026 | President University × Coordinating Ministry for Economic Affairs RI</div>
+            <h1 class="hero-title">EcoRoute Jakarta</h1>
+            <h2 class="hero-subtitle">AI-Powered Fleet Command Platform for Jakarta's Waste Transportation Supervision</h2>
+            <p class="hero-tagline">"Transitioning from reactive monitoring to measurable, transparent, and accountable predictive management."</p>
+            <div class="hero-btns">
+                <a href="#about" class="btn btn-primary glass">View Our Solution</a>
+                <a href="#" class="btn btn-secondary glass" style="border-color: rgba(255,255,255,0.2);">Download Executive Summary</a>
+            </div>
+            <div class="hero-badge glass">Case 1 — AI-Based Waste Transportation Monitoring & Supervision System</div>
+        </div>
+    </section>
+
+    <!-- Section 2: Problem Statement -->
+    <section id="problem">
+        <div class="container">
+            <h2 class="section-title fade-in">Critical Challenges in Jakarta's Waste Management</h2>
+            <p class="section-subtitle fade-in">Factual data driving the development of the EcoRoute platform</p>
+            
+            <div class="grid-2x2">
+                <div class="problem-card glass fade-in">
+                    <div class="card-icon">⛰️</div>
+                    <div class="card-number"><span class="counter" data-target="7800">0</span>–8,000</div>
+                    <h3 class="card-title">Tons/Day: Critical Landfill Capacity</h3>
+                    <p class="card-desc">Jakarta's daily waste volume exceeds optimal handling capacity. Uncoordinated queues at Bantargebang Landfill cause fuel waste, congestion, and systemic operational delays.</p>
+                </div>
+                <div class="problem-card glass fade-in">
+                    <div class="card-icon">🗺️</div>
+                    <div class="card-number"><span class="counter" data-target="30">0</span>–40%</div>
+                    <h3 class="card-title">Wasted Fuel from Fleet Route Inefficiency</h3>
+                    <p class="card-desc">Unoptimized routes result in excessive fuel consumption. Without AI-based routing, potential operational savings worth billions of rupiahs remain unrealized.</p>
+                </div>
+                <div class="problem-card glass fade-in">
+                    <div class="card-icon">👷</div>
+                    <div class="card-number">> 4 Hours</div>
+                    <h3 class="card-title">Without Rest: Driver Compliance & Safety</h3>
+                    <p class="card-desc">Government Regulation No. 55 of 2012 Article 90 sets driving time limits. Without real-time telemetry, fatigue violations go undetected until accidents occur.</p>
+                </div>
+                <div class="problem-card glass fade-in">
+                    <div class="card-icon">🌊</div>
+                    <div class="card-number">East/West</div>
+                    <h3 class="card-title">Flood Canal Violations</h3>
+                    <p class="card-desc">The absence of dedicated pickup routes for bulky waste encourages illegal dumping in Jakarta's vital waterways, exacerbating the city's flood risks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: What is EcoRoute -->
+    <section id="about">
+        <div class="container split-layout">
+            <div class="split-text fade-in">
+                <h2 class="section-title" style="text-align: left; font-size: 2.2rem;">EcoRoute: AI-Based Waste Fleet Command & Supervision System</h2>
+                <p>EcoRoute Jakarta is an enterprise-grade, web-based platform specifically designed to support the operational needs of the Jakarta Environmental Agency (DLH DKI Jakarta). The system integrates real-time fleet tracking, a landfill capacity predictive engine, automatic route violation detection, and an AI decision advisor within a unified command interface.</p>
+                <p>By combining open-source routing (OSRM), dynamic mapping (OpenStreetMap), and data-driven AI decision models, EcoRoute delivers fleet management capabilities previously only available in commercial systems costing hundreds of millions of rupiahs.</p>
+            </div>
+            <div class="split-visual fade-in">
+                <div class="mockup-panel glass">
+                    <div class="mockup-header">
+                        <div class="mockup-title">Command Center Overview</div>
+                        <div style="color: var(--accent); font-size: 0.8rem; font-weight: 600; letter-spacing: 1px;">LIVE SYSTEM</div>
+                    </div>
+                    <div class="mockup-grid">
+                        <div class="stat-mini">
+                            <div class="stat-mini-label">Active Fleets</div>
+                            <div class="stat-mini-val"><span class="counter" data-target="30">0</span> <div class="live-dot"></div></div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-label">Monitored Landfills</div>
+                            <div class="stat-mini-val"><span class="counter" data-target="5">0</span> <span style="font-size: 0.8rem; color: var(--text-sec); font-weight: normal; margin-left: 4px;">(Safe)</span></div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-label">Violations Today</div>
+                            <div class="stat-mini-val" style="color: var(--accent);">0</div>
+                        </div>
+                        <div class="stat-mini">
+                            <div class="stat-mini-label">Efficiency Rate</div>
+                            <div class="stat-mini-val"><span class="counter" data-target="98">0</span>.2%</div>
+                            <div class="progress-bg">
+                                <div class="progress-bar" id="eff-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Features -->
+    <section id="features">
+        <div class="container">
+            <h2 class="section-title fade-in">Platform Technical Capabilities</h2>
+            <p class="section-subtitle fade-in">Six integrated modules addressing all Case Statement requirements</p>
+            
+            <div class="grid-3x2">
+                <div class="feature-card glass fade-in">
+                    <div class="feature-number">01</div>
+                    <h3 class="feature-title">Real-Time Fleet Tracking</h3>
+                    <p class="feature-desc">Live position monitoring of 30 vehicle units on OpenStreetMap. Updates every 100ms with driver info, speed, payload, and precise ETA calculations.</p>
+                </div>
+                <div class="feature-card glass fade-in">
+                    <div class="feature-number">02</div>
+                    <h3 class="feature-title">Automated Route Violation Detection</h3>
+                    <p class="feature-desc">AI instantly detects deviations from permitted routes. Alerts are dispatched to supervisors with exact coordinates and timestamped visual documentation.</p>
+                </div>
+                <div class="feature-card glass fade-in">
+                    <div class="feature-number">03</div>
+                    <h3 class="feature-title">Landfill Queue Prediction</h3>
+                    <p class="feature-desc">Predictive engine calculates remaining capacity and projected inflow, providing early warnings 2–3 hours before queue crises occur — acting proactively, not reactively.</p>
+                </div>
+                <div class="feature-card glass fade-in">
+                    <div class="feature-number">04</div>
+                    <h3 class="feature-title">Convoy Scheduling & Distribution</h3>
+                    <p class="feature-desc">System distributes arrival waves across all landfills in a balanced and simultaneous manner — functioning similarly to an air traffic control network for waste.</p>
+                </div>
+                <div class="feature-card glass fade-in">
+                    <div class="feature-number">05</div>
+                    <h3 class="feature-title">Bulky Waste Dispatch Channel</h3>
+                    <p class="feature-desc">Dedicated digital channel for receiving, scheduling, and tracking bulky waste pickups to ensure they are securely disposed of and do not end up in waterways.</p>
+                </div>
+                <div class="feature-card glass fade-in">
+                    <div class="feature-number">06</div>
+                    <h3 class="feature-title">AI Advisor Desk (Bilingual ID/EN)</h3>
+                    <p class="feature-desc">Operators can query complex logistical questions in natural language. The system responds instantly with accurate, data-driven operational recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Compliance -->
+    <section id="compliance">
+        <div class="container">
+            <h2 class="section-title fade-in">Designed in Alignment with National Regulatory Frameworks</h2>
+            <p class="section-subtitle fade-in">EcoRoute is not only efficient — it is structurally compliant with applicable governmental regulations</p>
+            
+            <div class="reg-card glass fade-in">
+                <div class="reg-label">Gov. Regulation No. 55 of 2012</div>
+                <div class="reg-topic">Motor Vehicle Driver Safety</div>
+                <div class="reg-impl"><strong>Implementation:</strong> Automated fatigue monitoring — drivers exceeding 4 hours of continuous driving without rest are immediately flagged as critical anomalies within the command dashboard.</div>
+            </div>
+            
+            <div class="reg-card glass fade-in">
+                <div class="reg-label">Presidential Regulation No. 97 of 2017</div>
+                <div class="reg-topic">National Policy & Strategy on Waste Management</div>
+                <div class="reg-impl"><strong>Implementation:</strong> Operational data transparency dashboard designed specifically to support waste management performance reporting as mandated by national policy directives.</div>
+            </div>
+            
+            <div class="reg-card glass fade-in">
+                <div class="reg-label">Jakarta Regional Regulation No. 3 of 2013</div>
+                <div class="reg-topic">Waste Management</div>
+                <div class="reg-impl"><strong>Implementation:</strong> Immutable digital recording system for all transportation activities, effectively replacing manual reporting workflows that are highly vulnerable to manipulation.</div>
+            </div>
+            
+            <p class="compliance-footer fade-in">"Regulatory compliance is not an add-on — it is the foundational architecture of EcoRoute."</p>
+        </div>
+    </section>
+
+    <!-- Section 6: Workflow -->
+    <section id="workflow">
+        <div class="container">
+            <h2 class="section-title fade-in">EcoRoute System Workflow</h2>
+            
+            <div class="workflow-container fade-in" id="wf-container">
+                <div class="workflow-line">
+                    <div class="workflow-line-active" id="wf-line"></div>
+                </div>
+                
+                <div class="workflow-step" data-step="1">
+                    <div class="step-circle">1</div>
+                    <div class="step-title">DATA INGESTION<br><span style="font-weight:400; font-size:0.85rem">(GPS Telemetry)</span></div>
+                </div>
+                <div class="workflow-step" data-step="2">
+                    <div class="step-circle">2</div>
+                    <div class="step-title">AI PROCESSING<br><span style="font-weight:400; font-size:0.85rem">(Real-Time Analysis)</span></div>
+                </div>
+                <div class="workflow-step" data-step="3">
+                    <div class="step-circle">3</div>
+                    <div class="step-title">ANOMALY DETECTION<br><span style="font-weight:400; font-size:0.85rem">(Violations / Fatigue)</span></div>
+                </div>
+                <div class="workflow-step" data-step="4">
+                    <div class="step-circle">4</div>
+                    <div class="step-title">AUTOMATED DECISIONS<br><span style="font-weight:400; font-size:0.85rem">(Reroute / Alert)</span></div>
+                </div>
+                <div class="workflow-step" data-step="5">
+                    <div class="step-circle">5</div>
+                    <div class="step-title">FLEET EXECUTION<br><span style="font-weight:400; font-size:0.85rem">(Operator Confirmation)</span></div>
+                </div>
+                <div class="workflow-step" data-step="6">
+                    <div class="step-circle">6</div>
+                    <div class="step-title">AUDIT TRAIL<br><span style="font-weight:400; font-size:0.85rem">(Data Transparency)</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Impact & ROI -->
+    <section id="impact">
+        <div class="container">
+            <h2 class="section-title fade-in">Projected Impact & Return on Investment</h2>
+            <p class="section-subtitle fade-in">Estimates based on empirical Jakarta fleet operational data 2024–2025</p>
+            
+            <div class="roi-grid fade-in">
+                <div class="roi-card glass">
+                    <div class="roi-val">Rp 2–3B</div>
+                    <div class="roi-label">Potential monthly operational cost savings</div>
+                </div>
+                <div class="roi-card glass">
+                    <div class="roi-val"><span class="counter" data-target="500">0</span>+</div>
+                    <div class="roi-label">Fleet units manageable within a single instance</div>
+                </div>
+                <div class="roi-card glass">
+                    <div class="roi-val"><span class="counter" data-target="7000">0</span> T</div>
+                    <div class="roi-label">Bantargebang Landfill daily volume monitored</div>
+                </div>
+                <div class="roi-card glass">
+                    <div class="roi-val">< 2 Min</div>
+                    <div class="roi-label">System response time to critical fleet anomalies</div>
+                </div>
+            </div>
+            
+            <div class="table-container fade-in glass">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Performance Indicator</th>
+                            <th>Before EcoRoute</th>
+                            <th>With EcoRoute Implementation</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Landfill Queue Time</td>
+                            <td>2–4 hours average</td>
+                            <td>< 30 minutes (predicted & scheduled)</td>
+                        </tr>
+                        <tr>
+                            <td>Route Violation Detection</td>
+                            <td>Manual / Non-existent</td>
+                            <td>Automated, real-time mapping</td>
+                        </tr>
+                        <tr>
+                            <td>Driver Compliance Reporting</td>
+                            <td>Weekly, manual collation</td>
+                            <td>Daily, automated digital records</td>
+                        </tr>
+                        <tr>
+                            <td>Illegal Bulky Waste Dumping</td>
+                            <td>Unmonitored & reactive</td>
+                            <td>Tracked, scheduled & formally handled</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Credibility -->
+    <section id="credibility">
+        <div class="container">
+            <h2 class="section-title fade-in">Developed for the AI Open Innovation Challenge 2026</h2>
+            
+            <div class="credibility-card glass fade-in">
+                <ul class="credibility-list" style="list-style: none; text-align: left; margin: 0 auto; display: inline-block; width: 100%; max-width: 700px;">
+                    <li style="margin-bottom: 20px; font-size: 1.1rem; display: flex; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                        <strong style="color: var(--accent); font-weight: 600; flex: 0 0 160px;">Organizer</strong>
+                        <span style="opacity: 0.9;">President University × Coordinating Ministry for Economic Affairs RI × Jababeka & Co.</span>
+                    </li>
+                    <li style="margin-bottom: 20px; font-size: 1.1rem; display: flex; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                        <strong style="color: var(--accent); font-weight: 600; flex: 0 0 160px;">Case Provider</strong>
+                        <span style="opacity: 0.9;">Jakarta Environmental Agency (DLH DKI Jakarta)</span>
+                    </li>
+                    <li style="margin-bottom: 20px; font-size: 1.1rem; display: flex; padding-bottom: 16px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                        <strong style="color: var(--accent); font-weight: 600; flex: 0 0 160px;">Category</strong>
+                        <span style="opacity: 0.9;">Waste Management — Case 1: AI-Based Waste Transportation Monitoring & Supervision System</span>
+                    </li>
+                    <li style="margin-bottom: 0; font-size: 1.1rem; display: flex;">
+                        <strong style="color: var(--accent); font-weight: 600; flex: 0 0 160px;">Timeline</strong>
+                        <span style="opacity: 0.9;">February – August 2026</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="tech-pills fade-in" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; max-width: 900px; margin: 0 auto;">
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">OpenStreetMap</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">OSRM Routing Engine</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">Three.js</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">WebSocket Integration</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">AI Decision Engine</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">Bilingual NLP (ID/EN)</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">Real-Time Telemetry</div>
+                <div class="pill" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); color: var(--text-sec);">Predictive Analytics</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: CTA & Footer -->
+    <section id="cta" style="text-align: center; padding-bottom: 40px; min-height: 80vh;">
+        <div class="container fade-in">
+            <h2 class="cta-title" style="font-size: 4.5rem; font-weight: 800; margin-bottom: 16px; letter-spacing: -1.5px;">EcoRoute Jakarta</h2>
+            <div class="cta-sub" style="font-size: 1.6rem; color: var(--accent); margin-bottom: 32px; font-weight: 500;">Real Solutions. Measurable Data. Ready for Implementation.</div>
+            <p class="cta-desc" style="font-size: 1.15rem; color: var(--text-sec); max-width: 750px; margin: 0 auto 48px; line-height: 1.8;">EcoRoute is presented not merely as a concept — but as a working enterprise system designed with strict consideration for the actual operational constraints of the Jakarta Environmental Agency, national regulatory frameworks, and long-term scalability. We are ready to discuss, collaborate, and implement.</p>
+            
+            <div class="hero-btns" style="justify-content: center;">
+                <a href="#" class="btn btn-primary glass">Propose Collaboration</a>
+                <a href="#" class="btn btn-secondary glass" style="border-color: rgba(255,255,255,0.2);">Download Technical Documentation</a>
+            </div>
+            
+            <footer style="margin-top: 100px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.08); color: var(--text-sec); font-size: 0.95rem; line-height: 1.8;">
+                <p style="font-weight: 600; margin-bottom: 8px; color: var(--text-main);">© 2026 EcoRoute Team — AI Open Innovation Challenge 2026</p>
+                <p>Jakarta Environmental Agency · President University · Coordinating Ministry for Economic Affairs RI</p>
+            </footer>
+        </div>
+    </section>
+
+    <!-- Modular JS -->
+    <script src="js/three-bg.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
